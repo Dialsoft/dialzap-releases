@@ -1,0 +1,14 @@
+{
+  "name": "DIALZAP",
+  "description": "Zap'em: a sysop types /ZAP name, and strange things happen on that caller's screen",
+  "version": "2.0.1",
+  "tag": "DIALZAP-v2.0.1",
+  "published": "2026-12-25",
+  "setup": "https://github.com/Dialsoft/dialzap-releases/releases/download/DIALZAP-v2.0.1/DIALZAP-v2.0.1-Setup.exe",
+  "setup_size": 342661,
+  "zip": "https://github.com/Dialsoft/dialzap-releases/releases/download/DIALZAP-v2.0.1/DIALZAP-v2.0.1.zip",
+  "zip_size": 71551,
+  "release": "https://github.com/Dialsoft/dialzap-releases/releases/tag/DIALZAP-v2.0.1",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialzap-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialzap-releases/main/INSTALL.TXT"
+}
