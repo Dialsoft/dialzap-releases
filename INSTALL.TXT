@@ -1,0 +1,59 @@
+DIALZAP  Zap'em for The Major BBS v10                       Install Guide v2.0.1
+==============================================================================
+By Marc (Dialsoft) and Claude (Anthropic AI).
+Original Zap'em 1.0 to 1.8 (1996-1997) by Richard Iglar for Dialsoft.
+
+INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Run DIALZAP-v2.0.1-Setup.exe and check the folder (C:\BBSV10).
+   If Windows says "Windows protected your PC", that is because the file is
+   new and unsigned: click "More info", then "Run anyway".
+3. Start the BBS and look for DIALZAP LOADED in the audit trail.
+4. Log on and type /ZAP ME.
+
+ZIP
+Shut the BBS down, unzip into C:\BBSV10 keeping folders, start the BBS.
+
+IF DIALZAP LOADED IS NOT IN THE AUDIT TRAIL
+DIALZAP asks the BBS to load it without a menu page.  If yours does not, add
+a module page for "DIALZAP Zap'em" anywhere in the Menu Tree and restart.
+
+COMMANDS (sysops)
+    /ZAP                       help
+    /ZAP LIST                  all the zaps
+    /ZAP Joe                   pick a zap for Joe
+    /ZAP Joe COLORS BEEPS      zap Joe right away
+    /ZAP Joe SCROLL Go to bed! your own text in the marquee
+    /ZAP Joe GHOST I see you   your own words, typed by nobody
+    /ZAP Joe FILE BADUSER.ANS  an ANSI file from DIALZAP\ART
+    /ZAP ME FIRE               try one yourself; any key stops it
+    /ZAP WHO                   who is zapped now
+    /UNZAP Joe                 let Joe go (/UNZAP ALL: everybody)
+    /ZAP FILES                 files in DIALZAP\ART
+
+ZAPS
+    Can be combined:  COLORS NOISE BEEPS CRAZY FLASH STROBE
+    One at a time:    FORMAT ERROR LOCK SCROLL FILE FIRE MATRIX GHOST RANDOM
+
+SETTINGS (sysops, live)
+    /ZAP SET                   every setting, with explanations
+    /ZAP SET SECONDS 60        change one
+    /ZAP SET DEFAULTS          back to the options in DIALZAP.MSG
+Changes are saved in DIALZAP\DIALZAP.CFG.
+
+GOOD TO KNOW
+- When the time is up (180 seconds), a zapped caller is disconnected.
+  /ZAP SET HANGUP NO gives the prompt back instead.
+- Callers need ANSI on and an 80x24 screen or bigger.  LOCK and BEEPS work
+  without ANSI.
+- Callers with the ZAP key can zap themselves only.  /ZAP SET SELFKEY NONE
+  lets everybody do that.
+- FLASH and STROBE can be dangerous to people with photosensitive epilepsy.
+  Leave FLASHES at 3 or lower, and don't use them on callers who might be.
+
+UPGRADING FROM ZAP'EM 1.8
+Setup keeps your options.  An activation code is no longer needed.  Copy your
+own files for FILE and SCROLL to DIALZAP\ART.
+
+REMOVE IT
+Shut the BBS down, then Settings > Apps > DIALZAP > Uninstall.
